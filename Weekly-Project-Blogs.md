@@ -9,3 +9,6 @@ Since we have finally decided on what we will each be working on, the team is wa
 
 ## 03/14/2022
 Our team got most of the logistics of the project figured out. We have decided on utilizing the MIT License and have been spending the past week organizing the foundation of our GitHub repository. We are working on the README pages and finalizing the designs we have in mind for our web application. We wrote out a detailed code of conduct, contribution guidelines page, and initial wireframes. Our next step is to also finalize our tech stack and decide on the responsibilities of each member.
+
+## 03/21/2022
+I came up with some logo designs for our project. We wanted a logo that is minimalistic but also representative of our project's purpose. I updated the README file, but we still have to include other content that we have not touched yet. We have started to decide the roles for each member. 
