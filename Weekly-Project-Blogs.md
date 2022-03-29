@@ -12,3 +12,6 @@ Our team got most of the logistics of the project figured out. We have decided o
 
 ## 03/21/2022
 I came up with some logo designs for our project. We wanted a logo that is minimalistic but also representative of our project's purpose. I updated the README file, but we still have to include other content that we have not touched yet. We have started to decide the roles for each member. 
+
+## 03/28/2022
+The team took a list of goals for a minimal viable product and we decided to split the role/responsibilities based on each feature. I was assigned to work on creating the ability for users to create accounts. I have just started and am planning to use PHP or the Django framework for Python.
