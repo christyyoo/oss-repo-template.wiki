@@ -15,3 +15,10 @@ I came up with some logo designs for our project. We wanted a logo that is minim
 
 ## 03/28/2022
 The team took a list of goals for a minimal viable product and we decided to split the role/responsibilities based on each feature. I was assigned to work on creating the ability for users to create accounts. I have just started and am planning to use PHP or the Django framework for Python.
+
+## 04/11/2022
+After weeks of planning and deciding what tech stack to use, I finally was able to create a React application and install all the necessary libraries for our site. I was able to create some basic components including the Sidebar and Layout (main page).
+https://github.com/abagramian/RoomMate/commit/f472627bfef47c4ad28b31d8344dc23741b83bb1 
+
+## 04/20/2022
+I added a login page for the website and pushed it to our master branch. Meanwhile, Donna was adding a checklist component and we both had to deal with a merge conflict. It turns out that the CSS files we edited were being used for both components, and were messing up both our implementations. Donna and I had a lot of trouble resolving this conflict and we're still figuring it out... It's tough.
